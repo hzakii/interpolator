@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Interpolator</title>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Interpolator">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="interpolate.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Interpolator</h1>
+
+    <div class="point">
+      <label for="x">x =</label>
+      <input id="x" inputmode="decimal" autocomplete="off" spellcheck="false">
+      <label for="y">y =</label>
+      <input id="y" inputmode="decimal" autocomplete="off" spellcheck="false">
+    </div>
+
+    <div class="table">
+      <div class="axis axis-y">Y</div>
+      <input id="y1" aria-label="first Y" inputmode="decimal" autocomplete="off" spellcheck="false">
+      <input id="y2" aria-label="second Y" class="optional" inputmode="decimal" autocomplete="off" spellcheck="false">
+      <div class="axis axis-x">X</div>
+      <input id="x1" aria-label="first X" inputmode="decimal" autocomplete="off" spellcheck="false">
+      <input id="c11" aria-label="top-left cell" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+      <input id="c12" aria-label="top-right cell" class="optional" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+      <input id="x2" aria-label="second X" class="optional" inputmode="decimal" autocomplete="off" spellcheck="false">
+      <input id="c21" aria-label="bottom-left cell" class="optional" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+      <input id="c22" aria-label="bottom-right cell" class="optional" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+    </div>
+
+    <div class="result">
+      <span class="result-label">Result =</span>
+      <output id="result" aria-live="polite">—</output>
+    </div>
+    <p id="message" class="message"></p>
+
+    <button id="clear" type="button">Clear</button>
+
+    <p id="offline" class="offline">Open once with internet to use offline</p>
+  </main>
+</body>
+</html>
