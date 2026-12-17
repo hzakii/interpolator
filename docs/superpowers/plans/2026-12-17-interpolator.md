@@ -44,7 +44,7 @@ Output, exactly one of:
 - [ ] **Step 1: Create the repository and ignore file**
 
 ```bash
-cd /Users/zakariahani/Desktop/interpolator
+cd interpolator   # the project folder
 git init -b main
 printf '.DS_Store\n.claude/\n__pycache__/\n' > .gitignore
 ```
