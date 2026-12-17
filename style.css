@@ -36,14 +36,14 @@ body {
   background: var(--page);
   color: var(--text);
   font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
-  font-size: 17px; /* 16px or more stops iOS zooming in on focus */
+  font-size: 17px;
 }
 
 main {
   max-width: 480px;
   margin: 0 auto;
-  padding: calc(16px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right))
-    calc(16px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+  padding: calc(16px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right))
+    calc(16px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left));
 }
 
 h1 { margin: 0 0 20px; font-size: 20px; color: var(--accent); }
@@ -51,8 +51,9 @@ h1 { margin: 0 0 20px; font-size: 20px; color: var(--accent); }
 input {
   width: 100%;
   min-width: 0;
-  padding: 10px 8px;
+  padding: 10px 6px;
   font: inherit;
+  font-size: 16px; /* 16px or more stops iOS zooming in on focus */
   font-variant-numeric: tabular-nums;
   color: var(--text);
   background: var(--field);
@@ -76,7 +77,7 @@ input.invalid { border-color: var(--error); box-shadow: 0 0 0 2px var(--error); 
 
 .table {
   display: grid;
-  grid-template-columns: 1.5rem 4.75rem 1fr 1fr;
+  grid-template-columns: 1.25rem 3.5rem 1fr 1fr;
   gap: 6px;
   align-items: center;
 }
