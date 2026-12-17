@@ -194,7 +194,7 @@ test('only the first row and column filled', () => {
 
 - [ ] **Step 2: Run the tests to see them fail**
 
-Run: `node --test tests/`
+Run: `node --test`
 Expected: FAIL, `Cannot find module '../interpolate.js'`
 
 - [ ] **Step 3: Write `interpolate.js`**
@@ -334,7 +334,7 @@ Expected: FAIL, `Cannot find module '../interpolate.js'`
 
 - [ ] **Step 4: Run the tests to see them pass**
 
-Run: `node --test tests/`
+Run: `node --test`
 Expected: all tests pass, 0 failures.
 
 - [ ] **Step 5: Commit**
